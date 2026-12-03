@@ -912,6 +912,7 @@ Claude Code has a granular permission system to control what actions it can take
 - [mcp.run](https://mcp.run/) - Run MCP servers in a secure sandbox without local installation.
 - [Smithery](https://smithery.ai/) - Package registry for MCP servers with one-click install.
 - [OpenAgentRelay](https://github.com/ShakespeareLabs/open-agent-relay) - Expose a restricted local Claude Code or other agent command as a keyed trusted-LAN capability.
+- [Dingtu](https://github.com/guowei-3399/dingtu-client) - Open-source (MIT) multi-account & isolated multi-instance workbench for Claude Code (`CLAUDE_CONFIG_DIR`), Codex CLI, Cursor, and 14 other AI tools, with atomic switching, OS keychain storage, and live 5h/weekly quota tracking.
 
 ### Frameworks & Libraries
 
