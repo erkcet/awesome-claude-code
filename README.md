@@ -523,6 +523,7 @@ Use the existing test patterns in this project.
 - [mcp-server-todoist](https://github.com/abhiz123/todoist-mcp-server) - Todoist task management integration.
 - [sentry-mcp](https://github.com/getsentry/sentry-mcp) - Official Sentry error tracking integration.
 - [mcp-server-supabase](https://github.com/supabase/mcp) - Supabase database and auth integration.
+- [Health Vietnam MCP & Skills](https://github.com/healthvietnam/healthvietnam.com) - Zero-auth Remote Streamable HTTP MCP server (`https://healthvietnam.com/mcp`) with 5 clinical & nutrition `SKILL.md` skills, 16 free WHO Asia-Pacific calculators, and a 15-language health directory.
 
 ### MCP Resources
 
