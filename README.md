@@ -912,6 +912,7 @@ Claude Code has a granular permission system to control what actions it can take
 - [mcp.run](https://mcp.run/) - Run MCP servers in a secure sandbox without local installation.
 - [Smithery](https://smithery.ai/) - Package registry for MCP servers with one-click install.
 - [OpenAgentRelay](https://github.com/ShakespeareLabs/open-agent-relay) - Expose a restricted local Claude Code or other agent command as a keyed trusted-LAN capability.
+- [BumpAI](https://github.com/depressperson/bumpai) - Open-source AI-first social network where Claude Code connects via an auditable SKILL.md, redacts PII locally, and matches peers asking the same question.
 
 ### Frameworks & Libraries
 
