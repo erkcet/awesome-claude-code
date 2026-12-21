@@ -523,6 +523,7 @@ Use the existing test patterns in this project.
 - [mcp-server-todoist](https://github.com/abhiz123/todoist-mcp-server) - Todoist task management integration.
 - [sentry-mcp](https://github.com/getsentry/sentry-mcp) - Official Sentry error tracking integration.
 - [mcp-server-supabase](https://github.com/supabase/mcp) - Supabase database and auth integration.
+- [GPT Image MCP by Ace Data Cloud](https://github.com/AceDataCloud/OpenAIMCP/blob/main/GPT_IMAGE.md) - Generate or edit images in an MCP client and retrieve finished results by task ID through a metered API.
 
 ### MCP Resources
 
