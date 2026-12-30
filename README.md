@@ -164,6 +164,7 @@ claude -p "Generate a SQL migration to add a users table" --output-format text |
 ### Session Management
 
 ```bash
+- [Alook Claude Code Session Viewer](https://alook.ai/tools/claude-code-session-viewer) - Free browser-local JSONL viewer & redactor for inspecting and sharing Claude Code / Codex sessions safely (by [Alook](https://github.com/alookai/alook), Apache-2.0).
 # List recent sessions
 claude sessions list
 
